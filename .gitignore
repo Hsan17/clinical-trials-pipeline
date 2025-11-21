@@ -1,0 +1,46 @@
+__pycache__/
+.env
+venv/
+.airflow/
+logs/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+.env.*
+*.env
+*.env.example
+
+# Jupyter/iPython
+.ipynb_checkpoints
+*.ipynb
+
+# Data files (raw/intermediate/large)
+data/
+*.parquet
+*.csv
+*.json
+*.xlsx
+
+# Docker/Compose
+docker/.env
+airflow/logs/
+airflow/tmp/
+airflow/*.db
+airflow/*.sqlite
+
+# PowerBI files
+visualization/*.pbix
+
+# Others
+*.log
+*.tmp
+
+# VSCode/IDE
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+apache-airflow
+pandas
+numpy
+snowflake-connector-python
+snowflake-sqlalchemy
+requests
+pyarrow
